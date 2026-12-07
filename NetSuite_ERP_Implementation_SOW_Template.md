@@ -10,10 +10,18 @@
 > |---|---|
 > | `[PARTNER LEGAL NAME]` | Implementation partner's full legal name |
 > | `[PARTNER]` | Implementation partner's short name / abbreviation |
+> | `[PARTNER LOGO]` / `[CLIENT LOGO]` | Partner and client logos |
+> | `[PARTNER ADDRESS]` / `[PARTNER WEBSITE]` / `[PARTNER PHONE]` / `[PARTNER EMAIL]` | Partner contact details |
+> | `[STATE OF INCORPORATION]` | Partner's state of incorporation (Master Agreement) |
 > | `[CLIENT NAME]` | Client's name |
-> | `[$ …]` / `[RATE]` / `[AMOUNT]` | Fees, rates, and expense amounts |
-> | `[DATE]` / `[MM/DD/YY]` | Engagement-specific dates |
-> | `[SIGNATORY NAME]` / `[TITLE]` | Signatory details |
+> | `[COMPANY NAME]` | Client's legal name as "Company" in the Master Agreement signature block |
+> | `[CLIENT SUBSIDIARY 1]` / `[CLIENT SUBSIDIARY 2]` | Client subsidiaries in the Pilot |
+> | `[$ AMOUNT]` / `[$ TOTAL FEES]` / `[$ EXPENSES]` / `[$ TOTAL]` / `[$ ESTIMATED EXPENSES]` | Fees and expense amounts |
+> | `[RATE]` | Hourly billing rates |
+> | `[SOW DATE]` / `[SOW EXPIRATION DATE]` | SOW issue and expiration dates |
+> | `[PILOT KICKOFF DATE]` / `[PILOT GO-LIVE DATE]` / `[PHASE 1 KICKOFF DATE]` / `[PHASE 1 GO-LIVE DATE]` | Milestone dates |
+> | `[MM/DD/YY]` | Week-start dates in the pricing tables |
+> | `[SIGNATORY NAME]` / `[SIGNATORY TITLE]` | Partner signatory details |
 
 ---
 
