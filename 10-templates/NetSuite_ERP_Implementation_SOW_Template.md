@@ -1,3 +1,76 @@
+---
+id: TPL-SOW-001
+title: NetSuite ERP Implementation — Statement of Work
+aliases: [SOW Template, Implementation SOW, TPL-SOW-001]
+type: template
+deliverable: sow
+version: 1.0.0
+status: draft
+owner: ""
+created: 2026-12-01
+updated: 2026-12-11
+review_cycle: 6m
+applies_to:
+  edition: oneworld
+  methodology: suitesuccess
+  phases: [pilot, phase-1]
+tags:
+  - type/template
+  - deliverable/sow
+  - stage/initiate
+  - process/record-to-report
+  - process/design-to-build
+  - process/quality-mgmt
+  - process/procure-to-pay
+  - process/order-to-cash
+  - process/lead-to-quote
+  - process/call-to-resolution
+  - ns/oneworld
+  - ns/suitecommerce
+  - ns/suitescript
+  - ns/suiteflow
+  - ns/suitesuccess
+  - vendor/avalara
+  - vendor/dima-1099
+  - vendor/shepherd-cmms
+  - vendor/cloud-extend
+  - vendor/squareworks
+placeholders:
+  - PARTNER
+  - PARTNER_LEGAL_NAME
+  - PARTNER_ADDRESS
+  - PARTNER_PHONE
+  - PARTNER_EMAIL
+  - PARTNER_WEBSITE
+  - PARTNER_LOGO
+  - STATE_OF_INCORPORATION
+  - CLIENT_NAME
+  - COMPANY_NAME
+  - CLIENT_LOGO
+  - CLIENT_SUBSIDIARY_1
+  - CLIENT_SUBSIDIARY_2
+  - SOW_DATE
+  - SOW_EXPIRATION_DATE
+  - PILOT_KICKOFF_DATE
+  - PILOT_GO_LIVE_DATE
+  - PHASE_1_KICKOFF_DATE
+  - PHASE_1_GO_LIVE_DATE
+  - DATE
+  - MM/DD/YY
+  - RATE
+  - AMOUNT
+  - TOTAL
+  - TOTAL_FEES
+  - EXPENSES
+  - ESTIMATED_EXPENSES
+  - SIGNATORY_NAME
+  - SIGNATORY_TITLE
+  - TITLE
+related:
+  - "[[moc-implementation-methodology]]"
+  - "[[moc-process-areas]]"
+---
+
 # NetSuite ERP Implementation — Statement of Work
 
 **[PARTNER LOGO]**  ·  **[CLIENT LOGO]**
